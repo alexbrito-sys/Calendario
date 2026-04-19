@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    background-color: #f4f4f4;
+}
+
+.calendario-contenedor {
+    width: 450px;
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    padding-bottom: 20px;
+}
+
+.calendario-cabecera {
+    background: #f9f9f9;
+    padding: 15px;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.calendario-cabecera h2 {
+    margin: 0;
+    font-weight: normal;
+    color: #333;
+    font-size: 22px;
+}
+
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    border-top: 1px solid #e0e0e0;
+    border-left: 1px solid #e0e0e0;
+    margin-bottom: 10px;
+}
+
+/* La clase "dias-dinamicos" actúa como un sub-grid para que mantenga la forma */
+.dias-dinamicos {
+    display: contents; 
+}
+
+.dia {
+    border-right: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px;
+    height: 60px;
+    box-sizing: border-box;
+    color: #333;
+    font-size: 14px;
+}
+
+.dia.encabezado {
+    font-weight: bold;
+    text-align: center;
+    height: auto;
+    padding: 10px 0;
+    font-size: 13px;
+}
+
+.dia.vacio {
+    background-color: #fafafa;
+}
+
+.dia.activo {
+    background-color: #009eb3; /* Color turquesa de la imagen */
+    color: #fff;
+}
+
+.calendario-controles {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+.calendario-controles button {
+    width: 49%;
+    padding: 8px;
+    background: transparent;
+    border: 1px solid #8e44ad; /* Borde morado de la imagen */
+    color: #8e44ad;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.calendario-controles button:hover {
+    background-color: #f5edff;
+}
+
+.calendario-salto {
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+.calendario-salto label {
+    font-size: 14px;
+    margin-right: 10px;
+    color: #333;
+}
+
+.calendario-salto select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 14px;
+}

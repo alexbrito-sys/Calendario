@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario Interactivo</title>
+    <link rel="stylesheet" href="estilos-calendario.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="calendario.js"></script>
+</head>
+<body>
+
+    <div class="calendario-contenedor">
+        <header class="calendario-cabecera">
+            <h2 id="mes-anio">May 2018</h2>
+        </header>
+
+        <div id="calendario-grid" class="calendario-grid">
+            <div class="dia encabezado">Sun</div>
+            <div class="dia encabezado">Mon</div>
+            <div class="dia encabezado">Tue</div>
+            <div class="dia encabezado">Wed</div>
+            <div class="dia encabezado">Thu</div>
+            <div class="dia encabezado">Fri</div>
+            <div class="dia encabezado">Sat</div>
+            
+            <div id="dias-contenedor" class="dias-dinamicos"></div>
+        </div>
+
+        <div class="calendario-controles">
+            <button id="btnPrev">Previous</button>
+            <button id="btnNext">Next</button>
+        </div>
+
+        <div class="calendario-salto">
+            <label for="mes">Jump To: </label>
+            <select id="mes">
+                <option value="0">Jan</option>
+                <option value="1">Feb</option>
+                <option value="2">Mar</option>
+                <option value="3">Apr</option>
+                <option value="4">May</option>
+                <option value="5">Jun</option>
+                <option value="6">Jul</option>
+                <option value="7">Aug</option>
+                <option value="8">Sep</option>
+                <option value="9">Oct</option>
+                <option value="10">Nov</option>
+                <option value="11">Dec</option>
+            </select>
+            <select id="anio"></select>
+        </div>
+    </div>
+
+</body>
+</html>
